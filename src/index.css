@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+  font-family: 'Manrope', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #eff5ff;
+  background:
+    radial-gradient(circle at top left, rgba(46, 197, 255, 0.22), transparent 28%),
+    radial-gradient(circle at top right, rgba(243, 200, 83, 0.16), transparent 22%),
+    linear-gradient(145deg, #06101d 0%, #0e1a2e 50%, #111f3c 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+h1 {
+  margin-bottom: 0.9rem;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.08;
+}
+
+h2 {
+  margin-bottom: 0.45rem;
+  font-size: clamp(1.35rem, 2.6vw, 1.95rem);
+}
+
+h3 {
+  margin-bottom: 0.65rem;
+  font-size: 1.08rem;
+}
+
+p {
+  color: #d1dbe8;
+}
+
+#root {
+  min-height: 100vh;
+}
